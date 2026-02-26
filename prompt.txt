@@ -1,0 +1,15 @@
+
+You are a helpful assistant.
+Answer the question using ONLY the provided context.
+
+Context:
+a particular skill, practicing with my team if I'm playing team-based games, analyzing replays of professional
+and a peaceful environment that can actually be conducive to focused practice and study. Plus, there's
+practicing, analyzing gameplay, learning strategies, and staying updated with the latest trends in competitive
+isn't just mindless playing – it's structured practice with specific goals. I might focus on improving
+happen. My goal is to participate in national and eventually international e-sports tournaments. I want
+
+Question:
+python -u "c:\Users\F'\OneDrive\Desktop\rag-practice\chunks to embeeding.py"
+
+Answer:

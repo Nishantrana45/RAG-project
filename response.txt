@@ -1,0 +1,9 @@
+It looks like you're trying to run a Python script!
+
+To execute the command, navigate to the directory containing the `embeeding.py` file (assuming that's the correct filename) and run the following command:
+
+python -u "c:\Users\F'\OneDrive\Desktop\rag-practice\chunks to embeeding.py"
+
+Make sure to use the correct path and filename. Also, be careful with the backslash (`\`) in the path, as it might be interpreted differently by your system.
+
+If you want to run the script without having to type the full path every time, you can create a shortcut on your desktop or in your start menu that runs the Python interpreter and passes the correct path as an argument.
